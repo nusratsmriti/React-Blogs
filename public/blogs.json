@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+    "title": "Top 10 ES6 Features You Must Know",
+    "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+    "author": "Hamza Sohail",
+    "posted_date": "September 15, 2023",
+    "reading_time": 5,
+    "hashtags": ["beginners", "javascript", "es6", "programming"]
+  },
+  {
+    "id": 2,
+    "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+    "title": "Mastering Async/Await in JavaScript",
+    "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+    "author": "Ayesha Khan",
+    "posted_date": "October 2, 2023",
+    "reading_time": 6,
+    "hashtags": ["async", "await", "promises", "javascript"]
+  },
+  {
+    "id": 3,
+    "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+    "title": "JavaScript DOM Manipulation Made Easy",
+    "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+    "author": "Rafi Ahmed",
+    "posted_date": "November 10, 2023",
+    "reading_time": 7,
+    "hashtags": ["dom", "frontend", "webdev", "javascript"]
+  },
+  {
+    "id": 4,
+    "cover": "https://i.ibb.co/84Zfw2n/1.jpg",
+    "title": "Understanding Arrow Functions in ES6",
+    "author_img": "https://i.ibb.co/VvLNdLL/boy1.png",
+    "author": "Sara Rahman",
+    "posted_date": "December 5, 2023",
+    "reading_time": 4,
+    "hashtags": ["arrow-functions", "es6", "javascript", "tips"]
+  }
+]
